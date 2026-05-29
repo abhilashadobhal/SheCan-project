@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She Can Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="She Can Foundation home">
+      <span class="brand-mark">SC</span>
+      <span>She Can Foundation</span>
+    </a>
+    <button class="theme-toggle" type="button" aria-pressed="false">
+      <span class="sun">Light</span>
+      <span class="moon">Dark</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Educate. Empower. Elevate.</p>
+        <h1>Helping every girl believe she can.</h1>
+        <p class="intro">
+          She Can Foundation supports women and girls through education,
+          mentorship, health awareness, and community-led opportunities.
+        </p>
+        <a class="primary-button" href="#about">Learn More</a>
+      </div>
+
+      <div class="hero-image-wrap" aria-label="Women and girls learning together">
+        <img src="assets/she-can-foundation.png" alt="Women and girls learning together in a community education program">
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <p class="section-label">About Us</p>
+        <h2>We build confidence through care, learning, and opportunity.</h2>
+      </div>
+      <p>
+        Our NGO works with communities to create safe spaces where girls can
+        continue their education, discover new skills, and connect with mentors.
+        With small actions and steady support, we help young women move toward
+        independent, healthy, and hopeful futures.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 She Can Foundation. Together, we rise.</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.theme-toggle');
+
+    toggle.addEventListener('click', () => {
+      const isDark = document.body.classList.toggle('dark-mode');
+      toggle.setAttribute('aria-pressed', String(isDark));
+    });
+  </script>
+</body>
+</html>
